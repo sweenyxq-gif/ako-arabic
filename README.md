@@ -20,8 +20,10 @@
 
 | الملف — File | الحجم — Size | الأجهزة المناسبة — Recommended For |
 | --- | --- | --- |
-| **`ako-arabic-v1.0.0-arm64-v8a.apk`** | 56.2 MB | هواتف وأجهزة أندرويد 9+ الحديثة (64-bit `arm64-v8a`) |
-| **`ako-arabic-v1.0.0-tv-arm64-v8a.apk`** | 56.3 MB | أجهزة **Android TV / Google TV** (64-bit `arm64-v8a` — واجهة ريموت D-pad و Leanback launcher) |
+| **`ako-arabic-v1.0.0-mobile-universal.apk`** | 89.4 MB | **(موصى به للهواتف)** جميع هواتف وأجهزة أندرويد 9+ (`arm64-v8a` + `armeabi-v7a`) |
+| **`ako-arabic-v1.0.0-tv-universal.apk`** | 89.5 MB | **(موصى به للتلفاز)** جميع أجهزة **Android TV / Google TV / Fire TV** (`arm64-v8a` + `armeabi-v7a` — ريموت D-pad + Leanback) |
+| **`ako-arabic-v1.0.0-arm64-v8a.apk`** | 56.2 MB | نسخة أخف لهواتف أندرويد الحديثة 64-bit فقط (`arm64-v8a`) |
+| **`ako-arabic-v1.0.0-tv-arm64-v8a.apk`** | 56.3 MB | نسخة أخف لأجهزة Android TV الحديثة 64-bit فقط (`arm64-v8a`) |
 
 > **التحديث التلقائي داخل التطبيق:** يدعم أكو عربي التحقق من التحديثات والتنزيل والتثبيت مباشرة من **الإعدادات ← حول ← التحقق من التحديثات**.
 
