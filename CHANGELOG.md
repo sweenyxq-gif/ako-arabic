@@ -1,5 +1,21 @@
 # سجل التغييرات — Changelog
 
+## v1.2.0 (2026-12-25)
+
+### العربية
+- **الترجمة العربية والمشغّل:** فك تشفير ملفات الترجمة العربية `Windows-1256 (CP1256)` و `UTF-16` تلقائياً لمنع الرموز المشوّهة، ضبط اتجاه النص العربي (RTL) وعلامات الترقيم، تفعيل خط `IBM Plex Sans Arabic` افتراضياً، شريط مزامنة الترجمة المباشر، 4 قوالب جاهزة لمظهر الترجمة، وميزة نافذة داخل نافذة التلقائية (Auto-PiP) وتشغيل الصوت في الخلفية.
+- **تحسينات شاملة لـ Android TV والريموت:** شريط عنوان وتدرّج علوي/سفلي للمشغّل، إصلاح شريط التقدّم في وضع RTL، تنقّل ذكي بالأزرار (`CH+`/`CH-`، زر القائمة، تسريع التقديم التدريجي)، تحميل تلقائي عند التمرير في القوائم، وإصلاح زر التحديث والتنقل بالريموت عبر جميع الشاشات.
+- **تعريب كامل وتجربة استخدام أنظف:** تعريب قوائم الحلقات والمكتبة والتنزيلات والاستكشاف والإعدادات، شريط تبديل سريع للمزودات في الرئيسية، أشرطة تقدّم وشارات المشاهدة على الحلقات، شاشة إعدادات الشبكة المستقلة (DoH / WARP / ByeDPI)، شرائح قفز حسب المصدر في نتائج البحث، وشرائح فلترة في قوائم التصنيفات.
+- **سرعة وأداء أعلى بكثير:** تخزين مؤقت لوحدات المزودات في الـ Sandbox (خفض نقل البيانات عبر الجسر بنسبة ~95%)، رفع التزامن على الهواتف إلى 4 عمليات متزامنة، استكمال تنزيلات HLS عبر تحديث الروابط مع دعم تشفير `AES-128`، نسخ احتياطية مضغوطة (~4 KB بدلاً من ~5 MB)، وفحص متوازٍ للحلقات الجديدة مع دعم ByeDPI/WARP في الخلفية.
+- **تحديث مستودع المصادر (`ako-providers v2.5.0`):** 19 مصدراً عربياً (بإضافة **أكوام Akwam**)، استخراج الترجمة العربية المضمّنة من 11 موقعاً، تحسين البحث العربي (تجاهل التشكيل وتطبيع الهمزات تلقائياً)، قسم **مباريات اليوم** في **ياسين TV**، وأقسام **أحدث الحلقات** عبر المصادر الرئيسية.
+
+### English
+- **Arabic Subtitles & Player:** Automatic Windows-1256 (CP1256) / UTF-16 BOM subtitle transcoding, RTL cue direction & punctuation fixes, `IBM Plex Sans Arabic` default styling + 4 presets + live sync overlay, Auto-PiP & Background Audio on Android, screen-lock Back interception, Android/TV Playback Details ("Stats for Nerds"), and Live TV DVR behind-live offset + Channels drawer.
+- **Android TV & Remote Craft:** RTL-safe TV timeline, TV player title/scrim header, progressive seek acceleration, `CH+`/`CH-` & Menu shortcuts, TV auto-load-more pagination, and mirrored RTL TV focus navigation across tabs.
+- **Complete Arabic UI & Power UX:** Full localization across SeasonList, Downloads, Library, Feed, and Settings; quick provider switcher on Home; watched badges & progress bars; dedicated Network Settings subpage; `FlashList`-virtualized Search Results with 2-min cache & source jump chips; and active filter chips in catalog grids.
+- **Major Performance Gains:** Sandbox module-hash caching (-94.9% bridge bytes), 4-way mobile concurrency, HLS signed-URL resume + AES-128 support, compact backups (5.17 MB → 4.3 KB), parallel background episode checks with ByeDPI/WARP warm-up, and idle SAF sync throttling.
+- **Provider Ecosystem (`ako-providers v2.5.0`):** 19 standalone Arabic sources (including **Akwam**), embedded `.vtt`/`.srt` subtitle extraction across 11 embed sites, Arabic tashkeel/hamza fallback search & relevance ranking, Yacine TV **Today's Matches** EPG shelf, and **Latest Episodes** shelves.
+
 ## v1.0.0 (2026-12-24)
 
 ### العربية
