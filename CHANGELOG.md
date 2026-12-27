@@ -1,5 +1,19 @@
 # سجل التغييرات — Changelog
 
+## v1.2.1 (2026-12-27)
+
+### العربية
+- **أكو كاست — ربط التلفاز برمز QR أو PIN من 6 أرقام (بدون Google Cast):** خادم استقبال مدمج أصيل داخل تطبيق التلفاز و TV Box يعمل عبر شبكة Wi-Fi المحلية بأسلوب SmartTube، مع اقتران فوري عبر مسح QR أو إدخال 6 أرقام، اكتشاف تلقائي على الشبكة، تشغيل مباشر على ExoPlayer مع تحكّم كامل من الهاتف (تشغيل/إيقاف/تقديم/صوت/ترجمة)، وبديل تلقائي عبر الهاتف عند الحاجة.
+- **التحقق الذكي التلقائي من Cloudflare:** نافذة تحقق محسّنة تكتشف تحديات Cloudflare/Turnstile تلقائياً، تتجاوز التحقق بصمت عند الإمكان وتُغلق فور النجاح مع حفظ جلسة التحقق، مع إمكانية التفاعل اليدوي عند طلب التحقق البشري.
+- **إصلاحات عرض RTL للأرقام والرموز:** عزل رمز الـ PIN وعنوان الشبكة باتجاه LTR لمنع انعكاس نصفي الرمز في الواجهة العربية وتحديث اتجاه سهم الرجوع.
+- **تحديث مستودع المصادر (`ako-providers v2.5.1`):** 17 مصدراً عربياً نظيفاً (إزالة المصدرين المحصورين داخل العراق)، إصلاح شامل لمصدر **عرب فليكس (ArabFleex)** (التصنيفات، الصفحات، روابط 1080p المباشرة والترجمات)، تفعيل دعم تحقق Cloudflare الشامل لجميع المصادر، وإضافة بديل HTTPS/HTTP لقنوات **ياسين TV**.
+
+### English
+- **Ako Cast — SmartTube-Style QR & 6-Digit PIN TV Receiver (Zero Google Cast Needed):** Built-in native Android TV receiver (`NanoHTTPD` on port `47821` + SSDP & UDP LAN discovery) so any Android TV Box without Google Cast or Play Services pairs instantly via QR scan or 6-digit PIN, plays streams directly on ExoPlayer with two-way mobile playback controls, and falls back to phone proxy seamlessly if needed.
+- **Smart Cloudflare Auto-Verify & Auto-Close WebView:** Passive challenge detection across HTML providers with live localized status feedback, redirect clearance cookie persistence, automatic dialog close on pass, and interactive fallback when human verification is required.
+- **Arabic RTL BiDi Fixes:** Isolated 6-digit PINs and LAN IP addresses in LTR so Arabic RTL never swaps digit halves, plus mirrored RTL navigation arrow polish.
+- **Providers Update (`ako-providers v2.5.1`):** 17 clean Arabic sources (removed 2 Iraq-IP-only sources), full **ArabFleex** DB-SPA repair (categories, pagination, direct 1080p streams & embed subtitles), universal Cloudflare WebView verification support, and HTTPS/HTTP failover for **Yacine TV**.
+
 ## v1.2.0 (2026-12-25)
 
 ### العربية
